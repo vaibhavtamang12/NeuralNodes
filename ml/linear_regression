@@ -1,0 +1,8 @@
+Q1. What is linear regression and how is it used in predictive modelling?
+=> Linear regression is a supervised learning algorithm that predicts a continuous target variable by fitting the "best-fit" straight line to the data, allowing you to quantify the relationship between inputs and outputs for trend forecasting and causal inference.
+
+Q2. Can you explain the difference between simple linear regression and multiple linear regression?
+=> The core difference is that Simple Linear Regression uses a single independent variable to predict a target, whereas Multiple Linear Regression uses two or more independent variables to account for a more complex set of predictors.
+
+Q3. What assumptions are made in linear regression modelling?
+=>
